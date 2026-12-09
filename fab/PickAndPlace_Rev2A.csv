@@ -1,0 +1,20 @@
+Designator,Device,Footprint,Mid X,Mid Y,Ref X,Ref Y,Pad X,Pad Y,Pins,Layer,Rotation,SMD,Comment,Value,Type,Supplier,Datasheet
+C2,CL05B104KO5NNNC,C0402,17.179mm,-20.553mm,17.179mm,-20.553mm,17.179mm,-20.974mm,2,B,90,Yes,100nF,100nF,,LCSC,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
+C3,CL05B104KO5NNNC,C0402,18.545mm,-20.553mm,18.545mm,-20.553mm,18.545mm,-20.974mm,2,B,90,Yes,100nF,100nF,,LCSC,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
+C1,CL05B104KO5NNNC,C0402,12.1mm,-19.5mm,12.1mm,-19.5mm,12.1mm,-19.08mm,2,B,270,Yes,100nF,100nF,,LCSC,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
+C4,CL05A106MQ5NUNC,C0402,19.8mm,-22.2mm,19.8mm,-22.2mm,19.8mm,-21.78mm,2,B,270,Yes,10uF,10uF,,LCSC,https://item.szlcsc.com/datasheet/CL05A106MQ5NUNC/16204.html
+R3,0402WGF1000TCE,R0402,17.863mm,-22.22mm,17.863mm,-22.22mm,18.295mm,-22.22mm,2,B,180,Yes,100Ω,100Ω,Thick Film Resistor,LCSC,https://item.szlcsc.com/datasheet/0402WGF1000TCE/25819.html
+R1,0402WGF2002TCE,R0402,16.756mm,-18.941mm,16.756mm,-18.941mm,17.189mm,-18.941mm,2,B,180,Yes,20kΩ,20kΩ,Thick Film Resistors,LCSC,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf
+R2,0402WGF2002TCE,R0402,18.956mm,-18.941mm,18.956mm,-18.941mm,18.523mm,-18.941mm,2,B,0,Yes,20kΩ,20kΩ,Thick Film Resistors,LCSC,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf
+R5,RTT022551FTH,R0402,18.956mm,-17.741mm,18.956mm,-17.741mm,19.389mm,-17.741mm,2,B,180,Yes,2.55kΩ,2.55kΩ,Thick Film Resistor,LCSC,https://item.szlcsc.com/datasheet/RTT022551FTH/104143.html
+R4,RTT022551FTH,R0402,16.756mm,-17.741mm,16.756mm,-17.741mm,16.323mm,-17.741mm,2,B,0,Yes,2.55kΩ,2.55kΩ,Thick Film Resistor,LCSC,https://item.szlcsc.com/datasheet/RTT022551FTH/104143.html
+U1,SY75602ATWL-TR,DFN-8_L1.6-W1.4-P0.40-BL,13.7mm,-18.4mm,13.7mm,-18.4mm,13.1mm,-17.783mm,8,B,0,Yes,SY75602ATWL-TR,,,LCSC,https://item.szlcsc.com/datasheet/SY75602ATWL-TR/4180149.html
+Y1,SG3225VEN 156.250000M-CJGA3,OSC-SMD_6P-L3.2-W2.5-BL_SG3225EAN,18.517mm,-24.853mm,18.517mm,-24.853mm,19.807mm,-25.778mm,6,B,180,Yes,SG3225VEN 156.250000M-CJGA3,,,LCSC,https://item.szlcsc.com/datasheet/SG3225VEN%2520156.250000M-CJGA3/2080386.html
+C6,CL05A106MQ5NUNC,C0402,21.4mm,-22.8mm,21.4mm,-22.8mm,21.82mm,-22.8mm,2,B,180,Yes,10uF,10uF,,LCSC,https://item.szlcsc.com/datasheet/CL05A106MQ5NUNC/16204.html
+C5,CL05B104KO5NNNC,C0402,21.317mm,-24.553mm,21.317mm,-24.553mm,21.317mm,-24.974mm,2,B,90,Yes,100nF,100nF,,LCSC,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
+3V3,Test-Point,Test-Point-0.5mm,15.805mm,2.7mm,15.805mm,2.7mm,15.805mm,2.7mm,1,B,180,Yes,Test-Point,,,,
+GND,Test-Point,Test-Point-0.5mm,18.205mm,2.7mm,18.205mm,2.7mm,18.205mm,2.7mm,1,B,180,Yes,Test-Point,,,,
+PWR_GD,XL-1608UGC-04,LED0603-RD_GREEN,18.35mm,0mm,18.35mm,0mm,18.347mm,-0.799mm,2,B,90,Yes,XL-1608UGC-04,,,LCSC,https://item.szlcsc.com/datasheet/XL-1608UGC-04/1051413.html
+GPU0,NVLink_GA10X_Receptacle,NVLink_GA10X_2in1,-1.79mm,0.8mm,0mm,0mm,-23.325mm,0.8mm,129,T,0,No,NVLink_GA10X_Receptacle,NVLink_GA10X_Receptacle,,,
+GPU1,NVLink_GA10X_Receptacle,NVLink_GA10X_2in1,-1.79mm,-39.84mm,0mm,-40.64mm,-23.325mm,-39.84mm,129,T,0,No,NVLink_GA10X_Receptacle,NVLink_GA10X_Receptacle,,,
+R6,0402WGF1001TCE,R0402,16.063mm,0.858mm,16.063mm,0.858mm,15.631mm,0.858mm,2,B,0,Yes,1kΩ,1kΩ,Thick Film Resistor,LCSC,https://item.szlcsc.com/datasheet/0402WGF1001TCE/12256.html

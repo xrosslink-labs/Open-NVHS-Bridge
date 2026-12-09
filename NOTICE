@@ -1,0 +1,38 @@
+Open NVHS Bridge
+Copyright (c) 2026 XrossLink Labs
+
+Source Location: https://github.com/xrosslink-labs/Open-NVHS-Bridge
+
+The hardware design files in hardware/ and fab/ are Covered Source licensed
+under the CERN Open Hardware Licence Version 2 - Strongly Reciprocal
+(CERN-OHL-S-2.0); see LICENSE. The documentation and images (README.md,
+docs/, images/) are licensed under Creative Commons Attribution 4.0
+International (CC-BY-4.0); see LICENSE-docs.
+
+Product marking (CERN-OHL-S-2.0 section 4)
+-------------------------------------------
+Any Product Made from this Covered Source, or from modified Covered Source,
+must visibly and securely display on its PCB silkscreen:
+
+    Based on Open NVHS Bridge by XROSSLINK LABS
+    github.com/xrosslink-labs/Open-NVHS-Bridge
+
+in characters at least 0.8 mm tall. Only a Product that has no silkscreen
+may carry this text on its packaging or documentation instead. Where the
+Source Location of modified Covered Source differs, display that Source
+Location as well. This Notice must be retained in all copies and modified
+versions of the Covered Source.
+
+Trademarks
+----------
+This licence does not grant rights to the XrossLink Labs name or logo, the
+"Open NVHS Bridge" product branding, or the back-side silkscreen artwork,
+except for the product marking above. See TRADEMARKS.md.
+
+Disclaimer
+----------
+The Covered Source and any Products are provided 'as is', without warranty
+of any kind; see sections 6.1 and 6.2 of LICENSE.
+
+Not affiliated with or endorsed by NVIDIA Corporation. NVIDIA, NVLink, A100
+and GeForce RTX are trademarks of NVIDIA Corporation.
