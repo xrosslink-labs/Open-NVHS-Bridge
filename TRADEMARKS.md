@@ -19,6 +19,12 @@ This is the product-marking Notice in [NOTICE](NOTICE). It is a licence conditio
 
 Writing factual references such as "compatible with" or "derived from Open NVHS Bridge" in your own documentation is fine.
 
+## Permissions and enforcement
+
+Commercial builds must comply with CERN-OHL-S-2.0 (including retaining the required silkscreen notice and making any modified Covered Source available under the same licence) and must not use the XrossLink Labs name, logo, "Open NVHS Bridge" branding, or back-side artwork without written permission.
+
+For trademark permissions, licensing questions, or to report non-compliant builds or listings, email [legal@xrosslinklabs.com](mailto:legal@xrosslinklabs.com).
+
 ## NVIDIA
 
 This project is not affiliated with or endorsed by NVIDIA Corporation. NVIDIA, NVLink, A100 and GeForce RTX are trademarks of NVIDIA Corporation.

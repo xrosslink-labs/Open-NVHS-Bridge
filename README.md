@@ -63,7 +63,7 @@ COM is the margin left over after the receiver equalises the channel. 3 dB is th
 
 Read [`fab/FABRICATION.md`](fab/FABRICATION.md) before you order. At 50 Gb/s the stackup and via process are part of the design, and a fab's default settings will quietly undo most of the list above.
 
-If you'd rather not deal with via-in-pad and CAM checks, you can [buy one assembled](https://xrosslinklabs.com/products/open-nvhs-bridge).
+If you'd rather not deal with via-in-pad and CAM checks, you can [buy one assembled](https://xrosslinklabs.com/products/open-nvhs-bridge). For volume or institutional orders, email [sales@xrosslinklabs.com](mailto:sales@xrosslinklabs.com).
 
 ## License
 
@@ -75,6 +75,8 @@ Anything built from this design, modified or not, has to say so on its silkscree
 > github.com/xrosslink-labs/Open-NVHS-Bridge
 
 The exact terms are in [NOTICE](NOTICE). The name, logo and back-side artwork aren't covered by the license, so please rebrand if you sell your own (see [TRADEMARKS.md](TRADEMARKS.md)).
+
+Commercial builds must comply with CERN-OHL-S-2.0 (including the required silkscreen notice and publishing modifications under the same license) and must not use XrossLink Labs branding or back-side artwork. For licensing questions, trademark permissions, or to report non-compliant builds or listings, email [legal@xrosslinklabs.com](mailto:legal@xrosslinklabs.com).
 
 ## Support
 
