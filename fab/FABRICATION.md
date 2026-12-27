@@ -15,7 +15,7 @@ These files are ready to order from JLCPCB. Another fab can be used if it matche
 |---|---|---|
 | Layers / thickness | 6 layers, 1.2 mm | |
 | Stackup | **JLCPCB `JLC06121H-3313`**, 1 oz outer / 0.5 oz inner | The 85 Ω pairs (`w = 0.1782 mm`, `s = 0.200 mm`) are solved against this pressed stackup |
-| Impedance control | **Yes**, 85 Ω differential on L1/L6 | |
+| Impedance control | **Not needed** | The trace widths are already solved for 85 Ω on this stackup. Order it only if you need tested impedance (85 Ω differential on L1/L6); the fab may then adjust the widths. Don't rely on it to keep the via pads unchanged |
 | Via process | **Epoxy-filled and capped via-in-pad (VIPPO)**, `0.20 mm` drill / `0.35 mm` pad | Signal vias sit in the connector pads. Larger pads add capacitance at the launch |
 | Surface finish | **OSP** | Flat pads for the fine-pitch connectors, and no nickel layer |
 | Soldermask | **Green** recommended | White mask adds about 0.4 dB of loss at 25 GHz (see [SIGNAL_INTEGRITY.md](../docs/SIGNAL_INTEGRITY.md)) |
@@ -25,13 +25,13 @@ Board size: `49.33 × 48.09 mm`.
 
 ### Order note
 
-> Inner-layer non-functional pads are intentionally removed on signal vias; please do not add them back, and preserve the exact L2 pad cutouts and L2–L5 oval antipads.
+> Do not enlarge or shrink any via pad on any layer, inner layers included. Inner-layer non-functional pads are intentionally removed on signal vias; please do not add them back, and preserve the exact L2 pad cutouts and L2–L5 oval antipads.
 
 ### CAM check
 
 When the fab returns its modified production Gerbers, open them and confirm:
 
-- Via pads are still `0.35 mm`, not enlarged.
+- Via pads are still `0.35 mm` on every layer, not enlarged.
 - The inner layers have no pads at the 72 RX/REFCLK signal vias, and each RX pair has its `1.22 × 0.62 mm` oval antipad on L2–L5.
 - The `0.88 × 1.20 mm` L2 cutouts under the connector signal pads are unchanged.
 
